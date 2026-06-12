@@ -13,6 +13,9 @@
 #include <conio.h>
 
 DataMonitor::DataMonitor(const std::string& dataPath) : m_dataPath(dataPath) {
+    // 콘솔 코드 페이지를 UTF-8로 설정 (한글 깨짐 방지)
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
     // ANSI 컬러 활성화 (Windows 10+)
     HANDLE h = GetStdHandle(STD_OUTPUT_HANDLE);
     DWORD mode = 0;
