@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "id": 1, "name": "Apple",    "category": "Fruit",     "value": 1.50 },
+    { "id": 2, "name": "Banana",   "category": "Fruit",     "value": 0.80 },
+    { "id": 3, "name": "Carrot",   "category": "Vegetable", "value": 1.20 },
+    { "id": 4, "name": "Daikon",   "category": "Vegetable", "value": 0.90 },
+    { "id": 5, "name": "Eggplant", "category": "Vegetable", "value": 2.10 },
+    { "id": 6, "name": "Fig",      "category": "Fruit",     "value": 3.50 },
+    { "id": 7, "name": "Grape",    "category": "Fruit",     "value": 2.80 },
+    { "id": 8, "name": "Herb",     "category": "Spice",     "value": 1.00 }
+  ]
+}
